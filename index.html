@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Life in the UK Test 2026 App – Free Practice Questions &amp; Mock Exams</title>
+  <meta name="description" content="Prepare for the Life in the UK Test 2026 with 1000+ practice questions, full mock exams, and smart flashcards. Free iOS app for ILR, naturalisation &amp; spouse visa settlement applicants.">
+  <meta name="keywords" content="life in the uk test 2026, ILR test, naturalisation test, settlement test, spouse visa test, LITUK, british citizenship test, indefinite leave to remain, citizenship quiz">
+  <meta property="og:title" content="Life in the UK Test 2026 App – Free Practice Questions &amp; Mock Exams">
+  <meta property="og:description" content="1000+ practice questions, full mock exams, and smart flashcards. The free iOS app that helps you pass the Life in the UK Test first time.">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://bayex003.github.io/life-in-the-uk-test-site/">
+  <style>
+    :root {
+      --primary: #003399;
+      --accent: #FF9900;
+      --bg: #F8F9FA;
+      --text: #1a1a2e;
+      --text-muted: #666;
+      --card-bg: #ffffff;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    /* NAV */
+    nav {
+      background: white;
+      border-bottom: 1px solid var(--border);
+      padding: 16px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .nav-logo {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--primary);
+      text-decoration: none;
+    }
+    .nav-cta {
+      background: var(--primary);
+      color: white;
+      padding: 10px 20px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+      transition: opacity 0.2s;
+    }
+    .nav-cta:hover { opacity: 0.85; }
+
+    /* HERO */
+    .hero {
+      background: linear-gradient(135deg, #001a5c 0%, var(--primary) 60%, #1a4db3 100%);
+      color: white;
+      padding: 80px 24px;
+      text-align: center;
+    }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255,153,0,0.2);
+      border: 1px solid var(--accent);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 700;
+      padding: 6px 16px;
+      border-radius: 20px;
+      margin-bottom: 24px;
+      letter-spacing: 0.5px;
+    }
+    .hero h1 {
+      font-size: clamp(28px, 5vw, 52px);
+      font-weight: 900;
+      line-height: 1.15;
+      margin-bottom: 20px;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .hero h1 span { color: var(--accent); }
+    .hero p {
+      font-size: clamp(16px, 2vw, 20px);
+      color: rgba(255,255,255,0.85);
+      max-width: 540px;
+      margin: 0 auto 36px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--accent);
+      color: #1a1a00;
+      padding: 16px 32px;
+      border-radius: 14px;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 17px;
+      transition: transform 0.2s, opacity 0.2s;
+    }
+    .btn-primary:hover { transform: translateY(-2px); opacity: 0.92; }
+    .hero-note {
+      font-size: 13px;
+      color: rgba(255,255,255,0.6);
+    }
+    .hero-stats {
+      display: flex;
+      justify-content: center;
+      gap: 48px;
+      margin-top: 60px;
+      flex-wrap: wrap;
+    }
+    .hero-stat { text-align: center; }
+    .hero-stat .number {
+      font-size: 32px;
+      font-weight: 900;
+      color: var(--accent);
+      display: block;
+    }
+    .hero-stat .label {
+      font-size: 13px;
+      color: rgba(255,255,255,0.7);
+    }
+
+    /* SECTIONS */
+    section { padding: 72px 24px; max-width: 960px; margin: 0 auto; }
+    .section-label {
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--accent);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+    h2 {
+      font-size: clamp(24px, 4vw, 38px);
+      font-weight: 900;
+      color: var(--text);
+      margin-bottom: 16px;
+      line-height: 1.2;
+    }
+    .section-sub {
+      font-size: 17px;
+      color: var(--text-muted);
+      max-width: 540px;
+      margin-bottom: 48px;
+    }
+
+    /* FEATURES */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+    .feature-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      transition: box-shadow 0.2s;
+    }
+    .feature-card:hover { box-shadow: 0 8px 24px rgba(0,51,153,0.08); }
+    .feature-icon {
+      font-size: 28px;
+      margin-bottom: 14px;
+      display: block;
+    }
+    .feature-card h3 {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+    .feature-card p {
+      font-size: 15px;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+
+    /* HOW IT WORKS */
+    .how-bg { background: white; }
+    .how-bg > * { max-width: 960px; margin-left: auto; margin-right: auto; }
+    .steps {
+      display: flex;
+      gap: 32px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .step {
+      flex: 1;
+      min-width: 220px;
+      max-width: 280px;
+      text-align: center;
+    }
+    .step-number {
+      width: 52px;
+      height: 52px;
+      background: var(--primary);
+      color: white;
+      font-size: 22px;
+      font-weight: 900;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 16px;
+    }
+    .step h3 { font-size: 18px; font-weight: 800; margin-bottom: 8px; }
+    .step p { font-size: 15px; color: var(--text-muted); }
+
+    /* FAQ */
+    .faq-list { max-width: 700px; }
+    details {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      margin-bottom: 12px;
+      background: white;
+      overflow: hidden;
+    }
+    summary {
+      padding: 20px 24px;
+      font-weight: 700;
+      font-size: 16px;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: var(--text);
+    }
+    summary::after { content: "+"; font-size: 20px; color: var(--primary); }
+    details[open] summary::after { content: "−"; }
+    details p {
+      padding: 0 24px 20px;
+      font-size: 15px;
+      color: var(--text-muted);
+      line-height: 1.65;
+    }
+
+    /* BLOG */
+    .blog-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+    .blog-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      text-decoration: none;
+      color: var(--text);
+      transition: box-shadow 0.2s, transform 0.2s;
+      display: block;
+    }
+    .blog-card:hover { box-shadow: 0 8px 24px rgba(0,51,153,0.08); transform: translateY(-2px); }
+    .blog-tag {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--primary);
+      background: #eef2ff;
+      padding: 4px 10px;
+      border-radius: 6px;
+      display: inline-block;
+      margin-bottom: 14px;
+      letter-spacing: 0.5px;
+    }
+    .blog-card h3 {
+      font-size: 17px;
+      font-weight: 800;
+      margin-bottom: 10px;
+      line-height: 1.35;
+    }
+    .blog-card p { font-size: 14px; color: var(--text-muted); }
+    .blog-read-more {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--primary);
+      margin-top: 16px;
+      display: block;
+    }
+
+    /* CTA BANNER */
+    .cta-banner {
+      background: linear-gradient(135deg, var(--primary), #1a4db3);
+      color: white;
+      text-align: center;
+      padding: 72px 24px;
+    }
+    .cta-banner h2 { color: white; margin-bottom: 12px; }
+    .cta-banner p { color: rgba(255,255,255,0.8); font-size: 18px; margin-bottom: 32px; }
+
+    /* FOOTER */
+    footer {
+      background: white;
+      border-top: 1px solid var(--border);
+      padding: 32px 24px;
+      text-align: center;
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+    footer a { color: var(--primary); text-decoration: none; margin: 0 12px; }
+    footer a:hover { text-decoration: underline; }
+    .footer-links { margin-bottom: 12px; }
+
+    @media (max-width: 600px) {
+      .hero { padding: 56px 20px; }
+      .hero-stats { gap: 32px; }
+      section { padding: 52px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="/" class="nav-logo">Life in the UK: 2026</a>
+    <a href="https://apps.apple.com/app/id6758224897" class="nav-cta" target="_blank" rel="noopener">Download Free</a>
+  </nav>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-badge">Updated for 2026 Handbook</div>
+    <h1>Pass the <span>Life in the UK Test</span><br>First Time</h1>
+    <p>The only app you need to prepare for your ILR, naturalisation, or spouse visa settlement test. 1000+ questions, full mock exams, smart flashcards — free.</p>
+    <div class="hero-actions">
+      <a href="https://apps.apple.com/app/id6758224897" class="btn-primary" target="_blank" rel="noopener">
+        &#x2B07; Download Free on iOS
+      </a>
+      <span class="hero-note">Free to download &middot; No subscription &middot; iOS only</span>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat"><span class="number">1,000+</span><span class="label">Practice Questions</span></div>
+      <div class="hero-stat"><span class="number">~30%</span><span class="label">Fail Rate Without Prep</span></div>
+      <div class="hero-stat"><span class="number">2026</span><span class="label">Handbook Updated</span></div>
+    </div>
+  </div>
+
+  <!-- FEATURES -->
+  <section>
+    <div class="section-label">Features</div>
+    <h2>Everything you need to prepare</h2>
+    <p class="section-sub">Built specifically for the 2026 Life in the UK Test — not a recycled 2024 or 2025 app.</p>
+    <div class="features-grid">
+      <div class="feature-card">
+        <span class="feature-icon">&#x1F4DD;</span>
+        <h3>Full Mock Exams</h3>
+        <p>Replicate the real test exactly: 24 questions, 45-minute timer, scored instantly. Know if you're ready before test day.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon">&#x1F9E0;</span>
+        <h3>Smart Flashcards</h3>
+        <p>Spaced repetition so you retain what matters — not just what you last read. Study by chapter or across all topics.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon">&#x1F4CA;</span>
+        <h3>Weakness Tracker</h3>
+        <p>Identifies which chapters you're struggling on and focuses your revision where it counts most.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon">&#x26A1;</span>
+        <h3>Quick-Fire Mode</h3>
+        <p>10-question rapid sessions for revision on the go — commute, lunch break, five minutes before bed.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon">&#x1F310;</span>
+        <h3>Multi-Language Support</h3>
+        <p>Study in your first language if English isn't your strongest. Translations built directly into the app.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon">&#x1F4F5;</span>
+        <h3>Offline Access</h3>
+        <p>Everything works without a data connection. Study anywhere — no Wi-Fi, no problem.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <div class="how-bg">
+    <section>
+      <div class="section-label">How It Works</div>
+      <h2>From download to passing in three steps</h2>
+      <div class="steps">
+        <div class="step">
+          <div class="step-number">1</div>
+          <h3>Download Free</h3>
+          <p>Set your exam date and daily study goal during onboarding. The app builds your study plan automatically.</p>
+        </div>
+        <div class="step">
+          <div class="step-number">2</div>
+          <h3>Study Smart</h3>
+          <p>Use mock exams to benchmark, flashcards to memorise, and the weakness tracker to fill in gaps.</p>
+        </div>
+        <div class="step">
+          <div class="step-number">3</div>
+          <h3>Pass with Confidence</h3>
+          <p>Walk into your test having already passed dozens of practice exams under the same conditions.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- FAQ -->
+  <section>
+    <div class="section-label">FAQ</div>
+    <h2>Common questions about the Life in the UK Test</h2>
+    <div class="faq-list">
+      <details>
+        <summary>How hard is the Life in the UK test?</summary>
+        <p>Harder than most people expect. The test has around a 30% fail rate, meaning roughly 1 in 3 people fail on their first attempt. The questions require knowledge of British history, culture, government, and values — and they can be surprisingly specific. Consistent practice with mock exams and flashcards significantly improves your chances of passing first time. <a href="blog/how-hard-is-the-life-in-the-uk-test.html">Read our full guide.</a></p>
+      </details>
+      <details>
+        <summary>What is the pass rate for the Life in the UK test?</summary>
+        <p>Official figures suggest approximately 70% of candidates pass on their first attempt, meaning around 30% fail. Those who prepare thoroughly with practice tests perform significantly better than those who rely on reading the handbook alone. <a href="blog/life-in-the-uk-test-pass-rate.html">Read more about the pass rate and how to beat it.</a></p>
+      </details>
+      <details>
+        <summary>How many questions are on the Life in the UK test?</summary>
+        <p>The test has 24 multiple-choice questions and you have 45 minutes to complete it. You need to answer at least 18 questions correctly (75%) to pass. Our mock exams replicate this format exactly.</p>
+      </details>
+      <details>
+        <summary>Is the test the same for ILR and naturalisation?</summary>
+        <p>Yes — the Life in the UK Test is the same test whether you are applying for Indefinite Leave to Remain (ILR), settlement as a spouse or partner, or naturalisation as a British citizen. The test format, questions, and pass mark are identical. <a href="blog/ilr-vs-naturalisation-test.html">Read about the differences between ILR and naturalisation.</a></p>
+      </details>
+      <details>
+        <summary>Is the app free?</summary>
+        <p>Yes — the app is free to download and all core features including mock exams, flashcards, and the handbook are free. There is an optional one-time Supporter purchase for those who want to help fund ongoing development. It is not a subscription and you will never be charged automatically.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- BLOG -->
+  <div class="how-bg">
+    <section>
+      <div class="section-label">Study Guides</div>
+      <h2>Helpful articles for test takers</h2>
+      <div class="blog-grid">
+        <a href="blog/how-hard-is-the-life-in-the-uk-test.html" class="blog-card">
+          <span class="blog-tag">Preparation</span>
+          <h3>How Hard is the Life in the UK Test 2026?</h3>
+          <p>What makes the test difficult, what candidates get wrong, and how to prepare effectively.</p>
+          <span class="blog-read-more">Read guide &rarr;</span>
+        </a>
+        <a href="blog/life-in-the-uk-test-pass-rate.html" class="blog-card">
+          <span class="blog-tag">Statistics</span>
+          <h3>Life in the UK Test Pass Rate: What the Numbers Mean for You</h3>
+          <p>Understanding the pass rate and the most effective strategies to be in the 70% who pass first time.</p>
+          <span class="blog-read-more">Read guide &rarr;</span>
+        </a>
+        <a href="blog/ilr-vs-naturalisation-test.html" class="blog-card">
+          <span class="blog-tag">ILR &amp; Naturalisation</span>
+          <h3>ILR vs Naturalisation: What's the Difference?</h3>
+          <p>Both routes require the Life in the UK Test — here's what sets them apart and what to expect.</p>
+          <span class="blog-read-more">Read guide &rarr;</span>
+        </a>
+      </div>
+    </section>
+  </div>
+
+  <!-- CTA BANNER -->
+  <div class="cta-banner">
+    <h2>Ready to pass your Life in the UK Test?</h2>
+    <p>Download free and start your first mock exam in under 2 minutes.</p>
+    <a href="https://apps.apple.com/app/id6758224897" class="btn-primary" target="_blank" rel="noopener">
+      &#x2B07; Download Free on iOS
+    </a>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-links">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+      <a href="mailto:lifeintheuk2026.app@outlook.com">Support</a>
+    </div>
+    <p>&copy; 2026 Life in the UK Test App Project</p>
+  </footer>
+
+</body>
+</html>
